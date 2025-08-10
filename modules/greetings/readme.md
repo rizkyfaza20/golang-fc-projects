@@ -1,0 +1,1 @@
+greetings module works in declaring decoupled function without to be include in one file longer. this method use for create new modules and can be imported via the main function in the process. so let say it's intended to be library call by the caller.
